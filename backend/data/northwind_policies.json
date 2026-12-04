@@ -1,0 +1,23 @@
+[
+  {
+    "id": "friday-production-approval",
+    "title": "Friday production release approval",
+    "topic": "production release friday approval",
+    "rule": "Production releases on Friday require explicit approval from the on-call engineer.",
+    "details": "When approval is missing or unknown, warn the requester and recommend obtaining approval before deploying. Recon must never infer or claim approval."
+  },
+  {
+    "id": "main-merge-is-not-deployment",
+    "title": "Merging to main is not production deployment",
+    "topic": "main branch merge deployment",
+    "rule": "Merging code into main does not automatically mean production deployment is approved.",
+    "details": "Treat a merge to main and a production deployment as separate actions. Confirm deployment approval independently."
+  },
+  {
+    "id": "recorded-approvals-only",
+    "title": "Only recorded approvals count",
+    "topic": "approval recorded confirmation",
+    "rule": "Recon may state that approval exists only when the requester explicitly confirms it.",
+    "details": "If approval status is unknown, ask whether the on-call engineer approved the release. Do not invent an approver or approval record."
+  }
+]

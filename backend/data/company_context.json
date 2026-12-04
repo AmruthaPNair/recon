@@ -1,0 +1,6 @@
+{
+  "company": "Northwind",
+  "product": "Recon",
+  "purpose": "Help employees make better decisions when using AI by checking requests against company policies, goals, decisions, and working practices.",
+  "guardrails_scope": "This implementation provides deterministic policy guardrails. Safety and Behaviour are future layers, not implemented controls."
+}
